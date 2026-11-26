@@ -14,8 +14,7 @@
 | Concepts | File Systems, Process Management, REST APIs, Markdown |
 
 ## Featured Projects
-- [CSE103 Lab 3]( Coursework and Linux practical assignments) - Git workflows, API interaction, and Markdown documentation
-
+- [CSE103 Lab 3](https://github.com/manubhav078-cyber/cse103-lab-LAB3.git)
 ## Currently Working On
 - Semester 1 lab projects and building daily problem-solving habits
 
